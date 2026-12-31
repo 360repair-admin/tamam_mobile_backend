@@ -35,6 +35,7 @@ Rails.application.routes.draw do
         resources :vehicle_models, only: [:index]
       end
       resources :colors, only: [:index]
+      resources :cities, only: [:index]
     end
   end
 
